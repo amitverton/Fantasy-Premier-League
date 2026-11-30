@@ -79,11 +79,22 @@ This list goes stale; always re-verify against current-season sources.
   XI 4-3-3: Pickford; Konsa, Calafiori, Bogle, Van Hecke; Tavernier, Rogers,
   Mbeumo; Haaland, Barry, Jackson(C). Bench Lammens, Neto, Cherki, Robertson.
   LESSON: before a planned wildcard, only make transfers that pay THIS week.
-- WILDCARD: GW13-14, built over days not hours. Big WC question: keep Haaland
-  (£15.8, form 4.0, 78.8% owned, Maresca-era City wobbling — Forest 3-1 loss)?
-  WC shortlist from form tables: Vuskovic (BHA £5.3, 70pts), Van Hecke, Hill,
-  Evanilson (£6.6, 67pts, form 8.0), Trafford GK £5.0, Le Fée, Muharemović.
-  Then BENCH BOOST week after WC. FREE HIT for worst week ≤GW19. All die 2 Jan.
+- GW12 finals: 43+ vs ~low avg (week still strong). Tavernier 10, Robertson 11
+  (bench, again), Van Hecke 7 debut, Haaland 9 (blank streak over, uncaptained);
+  Jackson (C) 2 raw — captaincy switch backfired this once, logic stands.
+  Bogle flag = SUSPENDED (status s).
+- WILDCARD DRAFT built 30 Nov (activate before Tue 1 Dec 18:30 deadline):
+  SELL Bogle, Cherki, Mbeumo, Neto, Lammens. BUY Trafford 5.1, Hill 5.7,
+  Ødegaard 6.7, Groß 6.4, Lewis-Potter 5.5 (~£2.6 ITB after).
+  15: Pickford, Trafford; Van Hecke, Hill, Konsa, Calafiori, Robertson;
+  Ødegaard, Groß, Lewis-Potter, Tavernier, Rogers; Haaland, Jackson, Barry.
+  HAALAND KEPT (9 pts broke the streak; City exposure cut to him alone).
+  Vuskovic (75%) and Le Fée (25%) cut from pool on flags.
+  GW13 XI 4-4-2: Pickford; VH, Hill, Robertson, Konsa; Rogers, Tavernier,
+  Ødegaard, Groß; Haaland (C, H v Leeds), Jackson (VC). Bench Trafford,
+  Barry, Lewis-Potter, Calafiori.
+- BENCH BOOST: GW14 (BOU H HUL, LEE H IPS, AVL H CRY, EVE H FUL; fallback
+  GW16 if Friday flags). FREE HIT: worst week GW15-19. Chips die 2 Jan.
 - GW9: Sat 31 Oct, deadline 11:00. CHE v MUN 12:30; MCI v BHA (Haaland C,
   home); Arsenal AT Liverpool Sun (Calafiori flag + Konsa — tough);
   NEW v EVE Mon. Premium mids all cold (Bruno form 0.7, Palmer 3.0) —
