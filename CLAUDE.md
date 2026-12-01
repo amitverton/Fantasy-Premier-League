@@ -102,11 +102,13 @@ This list goes stale; always re-verify against current-season sources.
   for GW14 H v IPS — BB asset; user backs Forest/Leeds runs) and chose
   GIBBS-WHITE £7.8 over Ødegaard (form 6.7, 13 pts GW12, nailed 90s, breaks
   Arsenal concentration). 4 sells: Lammens, Cherki, Mbeumo, Neto. 4 buys:
-  Trafford, Gibbs-White, Groß, Lewis-Potter. ~£2.3 ITB.
+  Trafford, Gibbs-White, Groß, ALYSSON £4.9 (user-found: Villa MID, 5
+  straight starts, 16-pt GW10, form 8.7, 1.2% owned — replaced Lewis-Potter
+  in draft). ~£2.9 ITB.
   GW13 XI: Pickford; VH, Robertson, Konsa, Calafiori; Rogers, Tavernier,
-  Groß, Gibbs-White; Haaland(C), Jackson(VC). Bench Trafford, Barry, L-P,
-  Bogle(susp). Known risk: zero DEF cover tonight. Old draft squad below
-  superseded: Pickford, Trafford; Van Hecke,
+  Alysson(H EVE), Gibbs-White; Haaland(C), Jackson(VC). Bench Trafford,
+  Groß(1st sub, at BOU), Barry, Bogle(susp). Known risk: zero DEF cover
+  tonight; long both sides of AVL-EVE. Old draft squad below superseded: Pickford, Trafford; Van Hecke,
   Hill, Konsa, Calafiori, Robertson; Ødegaard, Groß, Lewis-Potter, Tavernier,
   Rogers; Haaland, Jackson, Barry. ~£2.4 ITB, 2 FTs preserved.
 - BENCH BOOST: GW14 (Sat 5 Dec; BOU H HUL, LEE H IPS, AVL H CRY, EVE H FUL;
