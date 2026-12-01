@@ -98,7 +98,16 @@ This list goes stale; always re-verify against current-season sources.
   GW13 XI 4-4-2: Pickford; VH, Hill, Robertson, Konsa; Rogers, Tavernier,
   Ødegaard, Groß; Haaland (C, H v Leeds), Jackson (VC). Bench Trafford,
   Barry, Lewis-Potter, Calafiori.
-- WILDCARD FINAL (user amendments, 1 Dec): KEPT Bogle (back from 1-game ban
+- FINAL GW13 DECISION (user's call, endorsed): NO WILDCARD — 3 transfers
+  for −4 instead (Lammens→Trafford, Cherki→Gibbs-White, Mbeumo→Alysson).
+  Neto KEPT (H v CRY). WILDCARD HELD as December-congestion insurance,
+  must still burn by 2 Jan (window GW15-18; BB GW14 unaffected; one chip
+  per GW). Rejected keeping Lammens to save 4 more: ManU defence (−17 GA)
+  makes Trafford's BB + rotation value worth the hit. ~£2.8 ITB.
+  GW13 XI: Pickford; VH, Robertson, Konsa, Calafiori; Rogers, Tavernier,
+  Alysson, Gibbs-White; Haaland(C), Jackson(VC). Bench Trafford, Neto,
+  Barry, Bogle(susp). Groß dodged a third time — watchlist.
+- (superseded) WILDCARD FINAL (user amendments, 1 Dec): KEPT Bogle (back from 1-game ban
   for GW14 H v IPS — BB asset; user backs Forest/Leeds runs) and chose
   GIBBS-WHITE £7.8 over Ødegaard (form 6.7, 13 pts GW12, nailed 90s, breaks
   Arsenal concentration). 4 sells: Lammens, Cherki, Mbeumo, Neto. 4 buys:
