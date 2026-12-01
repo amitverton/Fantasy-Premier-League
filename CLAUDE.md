@@ -98,8 +98,19 @@ This list goes stale; always re-verify against current-season sources.
   GW13 XI 4-4-2: Pickford; VH, Hill, Robertson, Konsa; Rogers, Tavernier,
   Ødegaard, Groß; Haaland (C, H v Leeds), Jackson (VC). Bench Trafford,
   Barry, Lewis-Potter, Calafiori.
-- BENCH BOOST: GW14 (BOU H HUL, LEE H IPS, AVL H CRY, EVE H FUL; fallback
-  GW16 if Friday flags). FREE HIT: worst week GW15-19. Chips die 2 Jan.
+- WILDCARD PLAYED GW13 (1 Dec). Squad live: Pickford, Trafford; Van Hecke,
+  Hill, Konsa, Calafiori, Robertson; Ødegaard, Groß, Lewis-Potter, Tavernier,
+  Rogers; Haaland, Jackson, Barry. ~£2.4 ITB, 2 FTs preserved.
+- BENCH BOOST: GW14 (Sat 5 Dec; BOU H HUL, LEE H IPS, AVL H CRY, EVE H FUL;
+  fallback GW16 if Friday flags). FREE HIT: worst week GW15-19 — likely GW15
+  (Spurs at... check) or GW18. Chips die 2 Jan.
+- Team-form audit 1 Dec (GW8-12): ELITE Bournemouth 18pts/+4.7, Spurs
+  +5.4xGD, Leeds +5.0; GOOD Arsenal, Brentford; UNLUCKY=buy-low Brighton
+  +3.5xGD on 7pts, Man City +1.6xGD on 3pts (Haaland rebound thesis);
+  OVERPERFORMING=caution Everton −3.9xGD on 10pts (Pickford gravity watch);
+  AVOID ManU (1pt, −5.8), Palace, Ipswich (−6.1), Fulham. Villa=Jackson
+  solo show (team −0.9). Forest regression already cashed. Newcastle: Barnes
+  £6.1/60pts the only near-dominator; watch, don't buy.
 - GW9: Sat 31 Oct, deadline 11:00. CHE v MUN 12:30; MCI v BHA (Haaland C,
   home); Arsenal AT Liverpool Sun (Calafiori flag + Konsa — tough);
   NEW v EVE Mon. Premium mids all cold (Bruno form 0.7, Palmer 3.0) —
