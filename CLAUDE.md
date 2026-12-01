@@ -98,8 +98,15 @@ This list goes stale; always re-verify against current-season sources.
   GW13 XI 4-4-2: Pickford; VH, Hill, Robertson, Konsa; Rogers, Tavernier,
   Ødegaard, Groß; Haaland (C, H v Leeds), Jackson (VC). Bench Trafford,
   Barry, Lewis-Potter, Calafiori.
-- WILDCARD pending: user to activate + submit before Tue 1 Dec 22:30
-  (earlier 'played' report was premature). Target squad: Pickford, Trafford; Van Hecke,
+- WILDCARD FINAL (user amendments, 1 Dec): KEPT Bogle (back from 1-game ban
+  for GW14 H v IPS — BB asset; user backs Forest/Leeds runs) and chose
+  GIBBS-WHITE £7.8 over Ødegaard (form 6.7, 13 pts GW12, nailed 90s, breaks
+  Arsenal concentration). 4 sells: Lammens, Cherki, Mbeumo, Neto. 4 buys:
+  Trafford, Gibbs-White, Groß, Lewis-Potter. ~£2.3 ITB.
+  GW13 XI: Pickford; VH, Robertson, Konsa, Calafiori; Rogers, Tavernier,
+  Groß, Gibbs-White; Haaland(C), Jackson(VC). Bench Trafford, Barry, L-P,
+  Bogle(susp). Known risk: zero DEF cover tonight. Old draft squad below
+  superseded: Pickford, Trafford; Van Hecke,
   Hill, Konsa, Calafiori, Robertson; Ødegaard, Groß, Lewis-Potter, Tavernier,
   Rogers; Haaland, Jackson, Barry. ~£2.4 ITB, 2 FTs preserved.
 - BENCH BOOST: GW14 (Sat 5 Dec; BOU H HUL, LEE H IPS, AVL H CRY, EVE H FUL;
