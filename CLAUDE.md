@@ -83,7 +83,12 @@ This list goes stale; always re-verify against current-season sources.
   (bench, again), Van Hecke 7 debut, Haaland 9 (blank streak over, uncaptained);
   Jackson (C) 2 raw — captaincy switch backfired this once, logic stands.
   Bogle flag = SUSPENDED (status s).
-- WILDCARD DRAFT built 30 Nov (activate before Tue 1 Dec 18:30 deadline):
+- GW12 FINAL: 43 vs 46 (below avg; Robertson 11 + Neto 9 stranded on bench
+  AGAIN — the WC/BB cure case). Season: 2 misses in 12.
+- GW13 deadline corrected: Tue 1 Dec 22:30 (user's app), not 18:30.
+- WC final check 1 Dec: all 5 buys OK/unflagged; buys £29.4 vs £31.8 avail
+  → ~£2.4 ITB. GREEN LIT for activation tonight.
+- WILDCARD DRAFT built 30 Nov (activate before Tue 1 Dec 22:30 deadline):
   SELL Bogle, Cherki, Mbeumo, Neto, Lammens. BUY Trafford 5.1, Hill 5.7,
   Ødegaard 6.7, Groß 6.4, Lewis-Potter 5.5 (~£2.6 ITB after).
   15: Pickford, Trafford; Van Hecke, Hill, Konsa, Calafiori, Robertson;
