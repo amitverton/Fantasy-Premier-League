@@ -98,7 +98,8 @@ This list goes stale; always re-verify against current-season sources.
   GW13 XI 4-4-2: Pickford; VH, Hill, Robertson, Konsa; Rogers, Tavernier,
   Ødegaard, Groß; Haaland (C, H v Leeds), Jackson (VC). Bench Trafford,
   Barry, Lewis-Potter, Calafiori.
-- WILDCARD PLAYED GW13 (1 Dec). Squad live: Pickford, Trafford; Van Hecke,
+- WILDCARD pending: user to activate + submit before Tue 1 Dec 22:30
+  (earlier 'played' report was premature). Target squad: Pickford, Trafford; Van Hecke,
   Hill, Konsa, Calafiori, Robertson; Ødegaard, Groß, Lewis-Potter, Tavernier,
   Rogers; Haaland, Jackson, Barry. ~£2.4 ITB, 2 FTs preserved.
 - BENCH BOOST: GW14 (Sat 5 Dec; BOU H HUL, LEE H IPS, AVL H CRY, EVE H FUL;
