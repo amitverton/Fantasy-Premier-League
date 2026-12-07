@@ -135,6 +135,24 @@ This list goes stale; always re-verify against current-season sources.
   NEW v EVE Mon. Premium mids all cold (Bruno form 0.7, Palmer 3.0) —
   that's why Saka money went to Cherki + bank.
 
+## Current state (7 Dec)
+
+- GW14: 37 vs 48 — 2nd straight miss. Jackson (C) blanked again (0-for-2 as
+  captain; Haaland 6+9 uncaptained alongside). BB was NOT played GW14.
+  (GW13 score still unrecorded — ask user.)
+- User solo moves since GW13: Neto → BARNES (Newcastle £6.3 — now 75 pts,
+  form 8.2, watchlist vindicated). Squad: Pickford, Trafford; Bogle,
+  Calafiori, Konsa, Van Hecke, Robertson; Gibbs-White, Tavernier, Barnes,
+  Rogers, Alysson; Haaland, Jackson, Barry. £3.0 ITB, 1 FT (rolling → 2).
+- CHIP SCHEDULE (3 chips, 5 deadlines — binding): GW15 none; GW16 (19 Dec)
+  BENCH BOOST (Haaland H HUL, Leeds pair H FUL, Tavernier H COV, Arsenal
+  pair H MUN; only Spurs-at-LIV weak); GW17 WILDCARD; GW18 FREE HIT
+  (17/18 swappable). All burn before 2 Jan.
+- GW15 (deadline Sat 12 Dec 17:30): NO transfers (roll FT). XI 3-4-3:
+  Pickford; VH, Robertson, Konsa; Barnes, Gibbs-White, Alysson, Tavernier;
+  Haaland(C, H v CHE), Jackson, Barry. VC Barnes (at IPS). Bench Trafford,
+  Calafiori, Rogers, Bogle (Anfield/Etihad travellers benched).
+
 ## Watchlist (user-flagged + data-confirmed)
 
 - Konsa: BOUGHT 19 Oct (user-flagged, verified 4 straight starts).
