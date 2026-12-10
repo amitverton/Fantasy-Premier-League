@@ -148,10 +148,15 @@ This list goes stale; always re-verify against current-season sources.
   BENCH BOOST (Haaland H HUL, Leeds pair H FUL, Tavernier H COV, Arsenal
   pair H MUN; only Spurs-at-LIV weak); GW17 WILDCARD; GW18 FREE HIT
   (17/18 swappable). All burn before 2 Jan.
-- GW15 (deadline Sat 12 Dec 17:30): NO transfers (roll FT). XI 3-4-3:
-  Pickford; VH, Robertson, Konsa; Barnes, Gibbs-White, Alysson, Tavernier;
-  Haaland(C, H v CHE), Jackson, Barry. VC Barnes (at IPS). Bench Trafford,
-  Calafiori, Rogers, Bogle (Anfield/Etihad travellers benched).
+- GW15 (deadline Sat 12 Dec 13:30 — corrected from user's app, NOT 17:30): NO transfers (roll FT). XI 3-4-3:
+  Pickford (at BHA); VH, Robertson, Konsa; Barnes, Gibbs-White, Alysson,
+  Tavernier; Haaland(C, H v CHE), Jackson, Barry. VC Barnes (at IPS).
+  Bench Trafford, Calafiori, Rogers, Bogle (Anfield/Etihad travellers benched).
+  Flag sweep 10 Dec: all 15 status 'a', zero flags. GW15 fixtures verified
+  vs app: Pickford/Barry at BHA, Calafiori+Konsa H v BOU (= Tavernier's away
+  game), Trafford+Bogle at LIV, Rogers at MCI, VH+Robertson at HUL.
+  REMINDER: confirm Bench Boost chip still shows on Pick Team page (Transfers
+  page only lists WC+FH — normal, BB/TC live on Pick Team screen).
 
 ## Watchlist (user-flagged + data-confirmed)
 
