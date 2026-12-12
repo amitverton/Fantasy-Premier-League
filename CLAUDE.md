@@ -157,6 +157,18 @@ This list goes stale; always re-verify against current-season sources.
   game), Trafford+Bogle at LIV, Rogers at MCI, VH+Robertson at HUL.
   REMINDER: confirm Bench Boost chip still shows on Pick Team page (Transfers
   page only lists WC+FH — normal, BB/TC live on Pick Team screen).
+- GW15 deadline-day review (12 Dec, user asked "no wildcard? I'm losing"):
+  WC audit says HOLD for GW17 — only ONE clear sell (Rogers £8.1 form 2.8),
+  12-13 of 15 are keepers, and ALL premium mid targets are cold (Palmer 2.8,
+  Bruno 4.2, Foden 1.0, Semenyo 0.2 just back, Saka still status i 0%).
+  A WC with no targets is a wasted chip. Season ledger: ~+69 vs avg overall
+  but last 5 recorded weeks flat-to-negative — the bleed is captaincy
+  variance + stranded bench, cured by BB GW16 + WC GW17 as scheduled.
+  ACTION: 1 FT (only 1 held — Barnes buy used one) Rogers → O.DANGO
+  (Brentford £6.2, form 7.2, 5 straight starts, returns 14/10 in GW12-13,
+  1.6% owned; Ødegaard rejected: starts but blanking 1/2/2, form 4.8).
+  Banks ~£1.9 → ~£4.9 ITB war chest for GW17 WC. Dango to bench (1st sub),
+  XI/captaincy unchanged: Haaland (C) H CHE, Barnes VC at IPS.
 
 ## Watchlist (user-flagged + data-confirmed)
 
