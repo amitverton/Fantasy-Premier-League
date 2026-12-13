@@ -169,6 +169,16 @@ This list goes stale; always re-verify against current-season sources.
   1.6% owned; Ødegaard rejected: starts but blanking 1/2/2, form 4.8).
   Banks ~£1.9 → ~£4.9 ITB war chest for GW17 WC. Dango to bench (1st sub),
   XI/captaincy unchanged: Haaland (C) H CHE, Barnes VC at IPS.
+- GW15 DEADLINE MISSED (2nd of season after GW5) — GW14 team rolled over:
+  Trafford(at LIV); Bogle(at LIV), Calafiori, Robertson; Gibbs-White,
+  Tavernier, Barnes, Rogers(at MCI); Haaland, Jackson(C, at COV), Barry(V,
+  at BHA). Bench Pickford, Alysson, Konsa, VH. Rogers→Dango NOT made (FT
+  rolls → 2 for GW16). Jackson(C) at Coventry = soft fixture, Alysson 1st
+  sub = decent insurance; cost is Trafford/Bogle at Anfield + Haaland
+  uncaptained H CHE.
+- NEXT: GW16 BENCH BOOST week (Sat 19 Dec). SET THE TEAM EARLY — Thu/Fri,
+  not deadline day. Full flag sweep + Dango-or-better re-verify + BB
+  go/no-go due Fri 18 Dec. 2 FTs, ~£3.0 ITB available.
 
 ## Watchlist (user-flagged + data-confirmed)
 
