@@ -176,9 +176,24 @@ This list goes stale; always re-verify against current-season sources.
   rolls → 2 for GW16). Jackson(C) at Coventry = soft fixture, Alysson 1st
   sub = decent insurance; cost is Trafford/Bogle at Anfield + Haaland
   uncaptained H CHE.
-- NEXT: GW16 BENCH BOOST week (Sat 19 Dec). SET THE TEAM EARLY — Thu/Fri,
-  not deadline day. Full flag sweep + Dango-or-better re-verify + BB
-  go/no-go due Fri 18 Dec. 2 FTs, ~£3.0 ITB available.
+- GW15 FINAL: 88 vs 50 — SEASON'S BEST WEEK, from the rolled-over team.
+  Jackson (C) 40 (20 raw at Coventry), Trafford 11 AT ANFIELD, Rogers 10
+  at MCI (sale cancelled — keep, H AVL), Alysson 13 stranded on bench.
+  Season ~+109 vs avg. The missed deadline out-scored the plan.
+- GW16 BENCH BOOST week — deadline Sat 19 Dec 15:00 (per app). BB confirmed
+  available on Pick Team page. VAN HECKE FLAGGED in app (dataset still
+  clean 14 Dec — app fresher, treat as doubtful; re-verify Fri).
+  PLAN (transfers Thu/Fri after midweek, NOT earlier): both FTs =
+  VH £5.2 → HILL (Bournemouth £5.9, form 7.0, 77 pts, ever-present, H COV)
+  + Robertson £4.3 → MUHAREMOVIĆ (Leeds £5.3, 79 pts, ever-present, H FUL,
+  3rd Leeds — legal). Kills both Anfield slots + the flag; ~£1.3 ITB after.
+  WC GW17 resets squad so buys judged on this week only.
+  BB XI: Trafford; Bogle, Calafiori, Konsa, Hill; Gibbs-White, Tavernier(VC),
+  Barnes, Rogers; Haaland(C, H HUL — the Oct-earmarked fixture), Jackson.
+  Bench (all count): Pickford, Alysson, Barry, Muharemović.
+  GW16 fixtures per app: LEE trio H FUL, ARS pair H MUN, Tavernier+Hill
+  H COV, Haaland H HUL, GW H EVE, Rogers H AVL, Barnes at BRE, Alysson+
+  Jackson at CHE, Pickford+Barry at NFO. Final sweep + submit Fri 18 Dec.
 
 ## Watchlist (user-flagged + data-confirmed)
 
