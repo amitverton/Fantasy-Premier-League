@@ -194,6 +194,11 @@ This list goes stale; always re-verify against current-season sources.
   GW16 fixtures per app: LEE trio H FUL, ARS pair H MUN, Tavernier+Hill
   H COV, Haaland H HUL, GW H EVE, Rogers H AVL, Barnes at BRE, Alysson+
   Jackson at CHE, Pickford+Barry at NFO. Final sweep + submit Fri 18 Dec.
+- BB FINAL SWEEP 19 Dec 11:00: ALL 15 CLEAN (VH flag cleared — transfers
+  still right: Anfield exit, not the flag, is the reason). Hill £5.8 OK,
+  Muharemović £5.3 OK. GREEN LIT: VH→Hill + Robertson→Muharemović (2 FTs),
+  ~£1.4 ITB after, BB ON, Haaland(C) H HUL, Tavernier(VC) H COV.
+  GW15 final avg confirmed 55 (88 vs 55). Awaiting submit confirmation.
 
 ## Watchlist (user-flagged + data-confirmed)
 
