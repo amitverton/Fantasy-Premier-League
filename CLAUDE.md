@@ -199,6 +199,12 @@ This list goes stale; always re-verify against current-season sources.
   Muharemović £5.3 OK. GREEN LIT: VH→Hill + Robertson→Muharemović (2 FTs),
   ~£1.4 ITB after, BB ON, Haaland(C) H HUL, Tavernier(VC) H COV.
   GW15 final avg confirmed 55 (88 vs 55). Awaiting submit confirmation.
+- BB SUBMITTED (screenshot 19 Dec 11:13): BB Active, transfers done.
+  15: Pickford, Trafford; Bogle, Calafiori, Muharemović, Konsa, Hill;
+  Gibbs-White, Tavernier(VC), Barnes, Rogers, Alysson; Haaland(C), Jackson,
+  Barry. WC+FH showed 'Unavailable' = normal one-chip-per-GW lock, back
+  after GW16 ends. NEXT: GW17 WILDCARD build (~£1.4 ITB, 1 FT accrues);
+  map GW17 deadline + fixtures when round wraps. Then FH GW18.
 
 ## Watchlist (user-flagged + data-confirmed)
 
