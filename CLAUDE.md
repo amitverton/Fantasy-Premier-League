@@ -206,6 +206,30 @@ This list goes stale; always re-verify against current-season sources.
   after GW16 ends. NEXT: GW17 WILDCARD build (~£1.4 ITB, 1 FT accrues);
   map GW17 deadline + fixtures when round wraps. Then FH GW18.
 
+- GW16 BB FINAL: 96 vs 65 — chip paid. Haaland(C) 26, Barnes 18, bench
+  contributed 22 (Alysson 15, Hill 5, Pickford 1, Konsa 1). Arsenal pair
+  0+1, Rogers 2, Jackson 2, Barry 2. Season ~+140 vs avg. Highest 155.
+- GW17 WILDCARD (deadline Sat 26 Dec 15:00, Boxing Day) — draft built 22 Dec:
+  SELL Rogers 7.7, Calafiori 5.5, Konsa 4.6, Pickford 5.5, Tavernier 6.6
+  (Arsenal collapsed 3pts/5 7-12; Everton shipped 13 in 5; Tavernier faded).
+  BUY Kelleher BRE GK 5.0 (ex-LIV now Brentford — verified legal),
+  Ajer BRE 4.6, Hall NEW 5.2, Rudoni COV 5.1 (71pts, 4.4%), Lewis-Potter
+  BRE 5.6 (3 BRE cap, all at IPS GW17). ~£5.8 ITB = January war chest
+  (Saka back, Palmer/Semenyo warming). Variant: Neto 6.5 buy-back for LP.
+  15: Trafford, Kelleher; Hill, Muharemović, Bogle, Ajer, Hall; Barnes,
+  Gibbs-White, Alysson, Rudoni, Lewis-Potter; Haaland, Jackson, Barry.
+  GW17 XI 3-4-3: Kelleher(at IPS); Ajer, Muharemović, Hill; Rudoni(H CHE),
+  Alysson(H LEE), LP, Barnes(H MCI); Haaland(C, at NEW), Jackson(H LEE),
+  Barry(VC, H SUN). Bench Trafford, GW(at MUN), Bogle, Hall.
+  USER HAD BARRY (C) in app — advised switch to Haaland (form 8.4, 114 pts).
+  Boxing Day fixtures verified via web: IPS-BRE, FUL-BHA, HUL-LIV (so
+  Tzolakis rejected for Kelleher), AVL-LEE, EVE-SUN, TOT-BOU, NEW-MCI 20:00.
+  ADVISED: activate WC + enter draft EARLY (tweaks stay free until deadline;
+  2 deadlines already missed). Final sweep on ping ~24 Dec.
+  NEXT: FH GW18 build immediately after Boxing Day — GW18 deadline likely
+  28-29 Dec (festive congestion), user to confirm from app. GW19 deadline
+  2 Jan = chip expiry.
+
 ## Watchlist (user-flagged + data-confirmed)
 
 - Konsa: BOUGHT 19 Oct (user-flagged, verified 4 straight starts).
