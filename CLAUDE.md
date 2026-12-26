@@ -291,6 +291,17 @@ red card, and Konsa's rotation in one morning):
   XI 3-4-3: Pickford(H SUN); Ajer, Hill, Gabriel; Rudoni, Alysson, LP,
   Barnes; Haaland(C), Jackson, Barry(VC). Bench Trafford, GW,
   Muharemović, Bogle. Deadline 15:00.
+- WC FINAL v4 = SUBMITTED PLAN (user chose Package A, "Neto in for
+  Rogers"): 4 moves — Calafiori→Ajer 4.7, Konsa→Gabriel 8.3,
+  Tavernier→Lewis-Potter 5.6, Rogers→NETO 6.5 (side-by-side last 5,
+  identical fixtures: Neto 31 pts vs Rogers 19 — buy-back at the price
+  we sold; October sell-low admitted). Pickford KEPT (user call).
+  Rudoni/Verbruggen/Hume dropped from plan. ~£0.2 ITB.
+  FINAL 15: Pickford, Trafford; Bogle, Ajer, Muharemović, Gabriel, Hill;
+  Gibbs-White, Alysson, Barnes, Neto, Lewis-Potter; Haaland, Jackson,
+  Barry. XI 3-4-3: Pickford; Ajer, Hill, Gabriel; Neto, Alysson, LP,
+  Barnes; Haaland(C), Jackson, Barry(VC). Bench Trafford, GW,
+  Muharemović, Bogle. Awaiting submit confirmation + GW18 deadline.
 
 ## Watchlist (user-flagged + data-confirmed)
 
