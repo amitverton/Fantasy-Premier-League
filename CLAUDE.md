@@ -276,6 +276,21 @@ red card, and Konsa's rotation in one morning):
   suspension; Ajer one rest GW15 (accepted, Kayode 4.5 alt); ALYSSON
   managed minutes (67/45/45/15/72, Emery subs him — form 8.4 justifies
   start, not a 90-min lock). Rule 2 added to repo.
+- WC FINAL v3 (user negotiation, ~13:00 Boxing Day): user staged 3 moves
+  WITHOUT activating WC (−8 showing!) — told to PRESS PLAY FIRST. User
+  wins: PICKFORD KEPT (H SUN today; Everton trend → January watchlist);
+  user's Arsenal-3-easy-games thesis accepted but J.Timber REJECTED on
+  Rule 2 (90/29/90/0/15, form 2.0, 25 pts — Konsa rotation repeated at
+  £6.5) → GABRIEL £8.3 (90×5, 85 pts, only nailed ARS DEF; White 0/60/
+  0/90/74 and Saliba 0/90/0/90/0 also rotate). Funded by Rogers→Rudoni
+  (same match today: COV v CHE, home talisman over cold traveller).
+  FINAL 5: Calafiori→Ajer, Tavernier→LP, Konsa→Gabriel, Rogers→Rudoni,
+  (Pickford kept; Verbruggen/Hume dropped from plan). ~£1.6 ITB.
+  15: Pickford, Trafford; Bogle, Ajer, Muharemović, Gabriel, Hill; GW,
+  Alysson, Barnes, Rudoni, LP; Haaland, Jackson, Barry.
+  XI 3-4-3: Pickford(H SUN); Ajer, Hill, Gabriel; Rudoni, Alysson, LP,
+  Barnes; Haaland(C), Jackson, Barry(VC). Bench Trafford, GW,
+  Muharemović, Bogle. Deadline 15:00.
 
 ## Watchlist (user-flagged + data-confirmed)
 
