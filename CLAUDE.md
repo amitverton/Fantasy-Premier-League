@@ -240,13 +240,19 @@ This list goes stale; always re-verify against current-season sources.
   Konsa £4.5 as rebound exposure, CANCEL Hall buy (was weakest pick).
   LESSON: cross-check aggregate claims against player-level data (PL-only);
   a −4 keeper line = probable red card, check before buying.
-  FINAL WC (4 out, 4 in): Rogers→Rudoni 5.1, Pickford→Verbruggen BHA 4.9
-  (82pts, 90s, at FUL), Calafiori→Ajer 4.7, Tavernier→Lewis-Potter 5.6.
-  ~£6.2 ITB. BRE exposure cut to 2. 15: Trafford, Verbruggen; Hill,
-  Muharemović, Bogle, Ajer, Konsa; Barnes, Gibbs-White, Alysson, Rudoni,
-  LP; Haaland, Jackson, Barry.
+  FINAL WC v2 (5 out, 5 in — Konsa re-added to sells after user asked
+  'is Konsa starting?': minutes 90/0/90/0/90 = strict Saliba/White
+  rotation, pattern says GW17 OFF. Nailed replacement beats coin-flip):
+  Rogers→Rudoni 5.1, Pickford→Verbruggen BHA 4.9 (82pts, 90s, at FUL),
+  Calafiori→Ajer 4.7, Tavernier→Lewis-Potter 5.6, Konsa→HUME SUN 4.1
+  (ever-present, 14/4/8 last 3, at EVE who scored 4 in 5; alt Ajayi HUL
+  4.2/73pts rejected on H-LIV fixture). ~£6.6 ITB. BRE exposure 2.
+  January note: Arsenal rebound re-entry via Gabriel/White (nailed), not
+  Konsa (rotation victim).
+  15: Trafford, Verbruggen; Hill, Muharemović, Bogle, Ajer, Hume; Barnes,
+  Gibbs-White, Alysson, Rudoni, LP; Haaland, Jackson, Barry.
   XI 3-4-3: Verbruggen; Ajer, Muharemović, Hill; Rudoni, Alysson, LP,
-  Barnes; Haaland(C), Jackson, Barry(VC). Bench Trafford, GW, Bogle, Konsa.
+  Barnes; Haaland(C), Jackson, Barry(VC). Bench Trafford, GW, Bogle, Hume.
   Submit before 15:00. Awaiting confirmation + GW18 deadline date.
 
 ## Watchlist (user-flagged + data-confirmed)
