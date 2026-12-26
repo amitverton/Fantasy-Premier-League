@@ -231,10 +231,23 @@ This list goes stale; always re-verify against current-season sources.
   2 Jan = chip expiry.
 - BOXING DAY 26 Dec ~morning: WC still NOT activated (app screenshots 2:31,
   1 FT, £1.2 ITB, old 15, Barry still C). GW16 avg finalized 68 (96 vs 68).
-  Final sweep: ALL 15 draft names CLEAN (Alysson form 8.4, Ajer dipped to
-  4.0 — kept). Sent step-by-step checklist: activate WC, 5 moves (fallbacks
-  Kayode 4.5 / Thiaw 4.9 if sell prices bite), XI, HAALAND (C) not Barry,
-  submit before 15:00. Awaiting confirmation screenshot + GW18 deadline date.
+- WC REVISED on user's two catches (both verified):
+  (1) 'Brentford 20pts/5' was WRONG — cup-polluted table. True league
+  GW12-16: W D D W + home thrashing BY NEWCASTLE (Barnes's 18 came in that
+  game) = 8pts. (2) KELLEHER SENT OFF GW16 (30 min, −4 = 1−2−3 red;
+  dataset status 'a' lags suspensions) → suspended GW17, REMOVED from
+  draft. (3) User: Arsenal still top — true; slump is Dec-only, so KEEP
+  Konsa £4.5 as rebound exposure, CANCEL Hall buy (was weakest pick).
+  LESSON: cross-check aggregate claims against player-level data (PL-only);
+  a −4 keeper line = probable red card, check before buying.
+  FINAL WC (4 out, 4 in): Rogers→Rudoni 5.1, Pickford→Verbruggen BHA 4.9
+  (82pts, 90s, at FUL), Calafiori→Ajer 4.7, Tavernier→Lewis-Potter 5.6.
+  ~£6.2 ITB. BRE exposure cut to 2. 15: Trafford, Verbruggen; Hill,
+  Muharemović, Bogle, Ajer, Konsa; Barnes, Gibbs-White, Alysson, Rudoni,
+  LP; Haaland, Jackson, Barry.
+  XI 3-4-3: Verbruggen; Ajer, Muharemović, Hill; Rudoni, Alysson, LP,
+  Barnes; Haaland(C), Jackson, Barry(VC). Bench Trafford, GW, Bogle, Konsa.
+  Submit before 15:00. Awaiting confirmation + GW18 deadline date.
 
 ## Watchlist (user-flagged + data-confirmed)
 
