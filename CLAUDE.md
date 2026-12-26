@@ -229,6 +229,12 @@ This list goes stale; always re-verify against current-season sources.
   NEXT: FH GW18 build immediately after Boxing Day — GW18 deadline likely
   28-29 Dec (festive congestion), user to confirm from app. GW19 deadline
   2 Jan = chip expiry.
+- BOXING DAY 26 Dec ~morning: WC still NOT activated (app screenshots 2:31,
+  1 FT, £1.2 ITB, old 15, Barry still C). GW16 avg finalized 68 (96 vs 68).
+  Final sweep: ALL 15 draft names CLEAN (Alysson form 8.4, Ajer dipped to
+  4.0 — kept). Sent step-by-step checklist: activate WC, 5 moves (fallbacks
+  Kayode 4.5 / Thiaw 4.9 if sell prices bite), XI, HAALAND (C) not Barry,
+  submit before 15:00. Awaiting confirmation screenshot + GW18 deadline date.
 
 ## Watchlist (user-flagged + data-confirmed)
 
