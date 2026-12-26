@@ -26,6 +26,24 @@ Robertson (now Tottenham), Konaté (Real Madrid), Luis Díaz (left PL 2025).
 Full verified squad-change log: data/2026-27/squad_updates_2026-27.md.
 This list goes stale; always re-verify against current-season sources.
 
+## Rule 2: MANDATORY pre-recommendation data checklist
+
+Before recommending ANY buy, keep, captain or start (user feedback 26 Dec:
+"this is the kind of data I need you to look at before making
+recommendations" — after catching cup-polluted Brentford record, Kelleher's
+red card, and Konsa's rotation in one morning):
+
+1. **Minutes by GW, last 5** — for every name in the brief, buys AND keeps.
+   90s = nailed; alternating 90/0 = rotation (Konsa); declining/sub minutes
+   = managed (Alysson). Never call someone nailed without this table.
+2. **Per-GW points incl. negatives** — a negative score means card/own
+   goal/howler: decode it before buying (Kelleher's −4 = red card =
+   suspended, while status field still read 'a').
+3. **League-only aggregates** — team form/records come from per-GW player
+   data (FPL counts PL only), NEVER from matches.csv totals (cup-polluted:
+   produced the false "Brentford 20pts/5").
+4. Flags/status + club verification as per Rule 1.
+
 ## Week-specific notes (temporary, check dates)
 
 - **EXPIRED (GW1 only):** the no-Aston-Villa restriction applied to GW1 2026/27
@@ -254,6 +272,10 @@ This list goes stale; always re-verify against current-season sources.
   XI 3-4-3: Verbruggen; Ajer, Muharemović, Hill; Rudoni, Alysson, LP,
   Barnes; Haaland(C), Jackson, Barry(VC). Bench Trafford, GW, Bogle, Hume.
   Submit before 15:00. Awaiting confirmation + GW18 deadline date.
+  Full 15 minutes-table run 26 Dec: 9 ever-present; Bogle GW13 0 =
+  suspension; Ajer one rest GW15 (accepted, Kayode 4.5 alt); ALYSSON
+  managed minutes (67/45/45/15/72, Emery subs him — form 8.4 justifies
+  start, not a 90-min lock). Rule 2 added to repo.
 
 ## Watchlist (user-flagged + data-confirmed)
 
