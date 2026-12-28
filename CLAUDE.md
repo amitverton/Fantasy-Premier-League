@@ -318,7 +318,16 @@ red card, and Konsa's rotation in one morning):
   Muharemović, Hill; Barnes(VC, H NFO), Neto, LP, Gibbs-White(at NEW);
   Haaland(C, at EVE), Jackson(H LIV). Bench Pickford(H MCI), Ajer 1st
   sub, Barry, Alysson. Rudoni stays on the buy list for January (4%
-  owned, no rush). NEXT SESSION: FH GW19 build, 30/31
+  owned, no rush). Coventry TRUE last-5 (player-data rebuild): D W L D D
+  = 6pts, 7-7 — mid, not the polluted 11pts/5; weakens Rudoni's team
+  engine, user's veto further vindicated.
+- GW18 SET (screenshot 28 Dec 11:27, pre-deadline): 5-3-2 Trafford; Hill,
+  Ajer, Gabriel, Bogle(V), Muharemović; Barnes, LP, Neto; Haaland(C),
+  Jackson. Bench Pickford, Alysson(flag, held), GW, Barry. Advised one
+  tweak: VC Bogle→Barnes (H NFO beats DEF at HUL for insurance). Bench
+  order harmless (flagged Alysson auto-skipped if absent). FH available,
+  all other chips spent. NEXT: FH GW19 build when round wraps (~30 Dec);
+  need GW19 deadline from app; chips expire at that deadline (2 Jan). NEXT SESSION: FH GW19 build, 30/31
   Dec — get GW19 deadline from user's app (likely 1-2 Jan); GW19 slate
   unverified (web conflicts: LEE-EVE 1 Jan; BHA-MUN/CHE-NEW/MCI-TOT or
   NFO-FUL/SUN-HUL 2 Jan). Real squad resumes GW20.
