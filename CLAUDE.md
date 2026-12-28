@@ -303,6 +303,23 @@ red card, and Konsa's rotation in one morning):
   Barnes; Haaland(C), Jackson, Barry(VC). Bench Trafford, GW,
   Muharemović, Bogle. Awaiting submit confirmation + GW18 deadline.
 
+- GW17 FINAL: 59 vs 60 (first sub-avg WC week; 3 misses in 17). Haaland(C)
+  24 carried it; Jackson 9, Ajer 7; six players on 2. ALYSSON 0 mins +
+  app flag (dataset lags again); his injury history is long (knee on
+  arrival, repeated soft-tissue). Season ~+139 vs avg.
+- GW18 (deadline Tue 29 Dec 22:00): FREE HIT HELD FOR GW19 (chip dies at
+  GW19 deadline 2 Jan, so it burns either way; GW18 fixtures already suit
+  the WC squad — Leeds trio at HUL, BRE pair at COV, Gabriel at FUL, Neto
+  at IPS, Barnes H NFO, Haaland at EVE). ONE transfer: Alysson £5.0 →
+  RUDONI £5.1 (the original WC pick; COV H BRE whose keeper Kelleher is
+  SUSPENDED; mins 62/90/90/90/63). XI 4-4-2: Trafford(at HUL); Gabriel,
+  Bogle, Muharemović, Hill; Barnes(VC, H NFO), Neto, Rudoni, LP;
+  Haaland(C, at EVE), Jackson(H LIV, form over Barry 3.8). Bench Pickford
+  (H MCI), Ajer 1st sub, GW, Barry. NEXT SESSION: FH GW19 build, 30/31
+  Dec — get GW19 deadline from user's app (likely 1-2 Jan); GW19 slate
+  unverified (web conflicts: LEE-EVE 1 Jan; BHA-MUN/CHE-NEW/MCI-TOT or
+  NFO-FUL/SUN-HUL 2 Jan). Real squad resumes GW20.
+
 ## Watchlist (user-flagged + data-confirmed)
 
 - Konsa: BOUGHT 19 Oct (user-flagged, verified 4 straight starts).
