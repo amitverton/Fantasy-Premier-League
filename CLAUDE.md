@@ -310,12 +310,15 @@ red card, and Konsa's rotation in one morning):
 - GW18 (deadline Tue 29 Dec 22:00): FREE HIT HELD FOR GW19 (chip dies at
   GW19 deadline 2 Jan, so it burns either way; GW18 fixtures already suit
   the WC squad — Leeds trio at HUL, BRE pair at COV, Gabriel at FUL, Neto
-  at IPS, Barnes H NFO, Haaland at EVE). ONE transfer: Alysson £5.0 →
-  RUDONI £5.1 (the original WC pick; COV H BRE whose keeper Kelleher is
-  SUSPENDED; mins 62/90/90/90/63). XI 4-4-2: Trafford(at HUL); Gabriel,
-  Bogle, Muharemović, Hill; Barnes(VC, H NFO), Neto, Rudoni, LP;
-  Haaland(C, at EVE), Jackson(H LIV, form over Barry 3.8). Bench Pickford
-  (H MCI), Ajer 1st sub, GW, Barry. NEXT SESSION: FH GW19 build, 30/31
+  at IPS, Barnes H NFO, Haaland at EVE). Rudoni proposal VETOED by user
+  ("bonkers") — CORRECT per the João Pedro lesson: never sell a flagged
+  player pre-ruling when holding is insured (12 fit outfielders for 10
+  spots). NO TRANSFER — FT rolls → 2 FTs at GW20 (FH week consumes none).
+  Alysson HELD, benched. XI 4-4-2: Trafford(at HUL); Gabriel, Bogle,
+  Muharemović, Hill; Barnes(VC, H NFO), Neto, LP, Gibbs-White(at NEW);
+  Haaland(C, at EVE), Jackson(H LIV). Bench Pickford(H MCI), Ajer 1st
+  sub, Barry, Alysson. Rudoni stays on the buy list for January (4%
+  owned, no rush). NEXT SESSION: FH GW19 build, 30/31
   Dec — get GW19 deadline from user's app (likely 1-2 Jan); GW19 slate
   unverified (web conflicts: LEE-EVE 1 Jan; BHA-MUN/CHE-NEW/MCI-TOT or
   NFO-FUL/SUN-HUL 2 Jan). Real squad resumes GW20.
