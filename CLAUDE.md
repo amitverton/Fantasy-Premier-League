@@ -332,6 +332,24 @@ red card, and Konsa's rotation in one morning):
   unverified (web conflicts: LEE-EVE 1 Jan; BHA-MUN/CHE-NEW/MCI-TOT or
   NFO-FUL/SUN-HUL 2 Jan). Real squad resumes GW20.
 
+- GW19 FREE HIT (deadline Fri 1 Jan 22:30 per user's app; chip dies at
+  this deadline). Fixtures verified from app: LEE-EVE, BHA-MUN, ARS-IPS,
+  BRE-CRY, LIV-COV (avoid), NFO-FUL, SUN-HUL, BOU-AVL, CHE-NEW, + MCI-TOT.
+  PROVISIONAL FH XI (built 28 Dec on GW14-17 data, all minutes-verified;
+  resweep after GW18 midweek games REQUIRED):
+  4-3-3: Trafford; Gabriel, De Cuyper (115pts, 14+10 last 2), Muharemović,
+  Hume; Groß (100pts, 90×4, H MUN at last), Lewis-Potter, Anderson (City,
+  90/90/82/90 — beats Enzo 65/90/77/63); Haaland (C, H TOT, form 9.0,
+  126pts), Calvert-Lewin (90×4, H EVE old club), Havertz (VC, H IPS,
+  pts rising 2/6/8/9). Bench: Ndoye 1st sub (H FUL insurance), Mukiele,
+  cheapest GK + £4.3 body. ~£96, all 11 starters AT HOME.
+  REJECTED on minutes: Eze (90/8/15/20), Madueke (69/71/74/33), Enzo.
+  Clubs: LEE 3 (cap), BHA 2, ARS 2, MCI 2 — legal.
+  TIMELINE: user pings Thu 31 Dec → final sweep → activate FH + enter
+  Thu night → Fri 22:30 deadline with buffer. Real squad returns GW20
+  with 2 FTs + January agenda (Saka return, Alysson fitness, Rudoni,
+  Everton/Pickford watch).
+
 ## Watchlist (user-flagged + data-confirmed)
 
 - Konsa: BOUGHT 19 Oct (user-flagged, verified 4 straight starts).
