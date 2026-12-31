@@ -350,6 +350,25 @@ red card, and Konsa's rotation in one morning):
   with 2 FTs + January agenda (Saka return, Alysson fitness, Rudoni,
   Everton/Pickford watch).
 
+- GW18 FINAL: 48 vs 54 (4th miss in 18). Haaland(C) 4 at EVE, Barnes 15,
+  GW 9 stranded on bench, HILL 0 + flagged (44 min — GW20 agenda item).
+  Alysson played a cameo (1 pt, flag clearing). Season ~+133 vs avg.
+- FH FINAL SWEEP 31 Dec: DCL 75% + Ndoye 75% (16 min GW18) — BOTH OUT of
+  FH. DCL → DELAP £5.3 (mins 83/67/90/90, pts 11/9/1/7, 100%, H FUL;
+  Brobbey injured 0%, Nmecha form 1.4 — rejected). Ndoye dropped; Mukiele
+  (90 min, H HUL) = only real sub + 3 fodder. All other 11 clean with
+  full GW18 minutes (Gabriel 90, Groß 90/5, Trafford 90/6, Muharemović
+  90/6, Hume 90, De Cuyper 67, LP 81, Anderson 90, Havertz 76/5,
+  Haaland 90).
+  FH FINAL XI 4-3-3 (all home, all 100%): Trafford; Gabriel, De Cuyper,
+  Muharemović, Hume; Groß, LP, Anderson; Haaland(C, H TOT), Delap,
+  Havertz(VC, H IPS). Leeds 2 after DCL exit. ~£95.
+  KNOWN RISK: 48-hr turnaround = league-wide rotation; all picks are
+  recent 90-min regulars; Anderson the most exposed (Maresca).
+  SUBMIT Fri 1 Jan evening, deadline 22:30 — last chip, no second chance.
+  GW20 AGENDA: Hill flag, Alysson fitness, 2 FTs, ~£0.1 ITB, January
+  market (Saka, Rudoni, Everton/Pickford watch), new chip set arrives.
+
 ## Watchlist (user-flagged + data-confirmed)
 
 - Konsa: BOUGHT 19 Oct (user-flagged, verified 4 straight starts).
