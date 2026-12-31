@@ -368,6 +368,12 @@ red card, and Konsa's rotation in one morning):
   SUBMIT Fri 1 Jan evening, deadline 22:30 — last chip, no second chance.
   GW20 AGENDA: Hill flag, Alysson fitness, 2 FTs, ~£0.1 ITB, January
   market (Saka, Rudoni, Everton/Pickford watch), new chip set arrives.
+- 1 JAN deadline-day sweep: ALL 12 FH names CLEAN. GW18 avg finalized 56
+  (48 vs 56). App confirms MCI-TOT (Haaland TOT (H)) + all FH fixtures;
+  FH still unplayed at 2:23am, 2 FTs + £0.1 on real squad, Hill still
+  flagged (moot under FH; GW20 item). Execution list sent: activate FH,
+  build 15 (XI + Mukiele + 3 fodder), Haaland(C) H TOT, Havertz(VC),
+  submit before Fri 22:30. Awaiting confirmation screenshot.
 
 ## Watchlist (user-flagged + data-confirmed)
 
