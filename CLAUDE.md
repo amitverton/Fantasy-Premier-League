@@ -388,6 +388,19 @@ red card, and Konsa's rotation in one morning):
   FINAL FH XI 4-3-3: Trafford; Gabriel, De Cuyper, Muharemović, Hume;
   Groß, Lewis-Potter, GIBBS-WHITE; Haaland(C, H TOT), Delap, Havertz(VC).
   Bench Mukiele + 3 fodder.
+- FH v3 (user: "waste of £5m / only 2 Arsenal v Ipswich" — VERIFIED and
+  endorsed): LEWIS-POTTER → ØDEGAARD £6.9 (mins 61/90/82/90/90, form 5.2
+  = best fit Arsenal player, 87 pts — the Dec "starts but blanks" read is
+  stale; Rice 3.0, Tzolis behind him). 3rd ARS legal (Gabriel, Havertz,
+  Ødegaard — cap). LP was weakest starter (66-81 mins, 3+2 last two,
+  H CRY draw-machine). Uses £1.2 of the £4.8.
+  FH AS BUILT (screenshots 6:36/6:43, FH ACTIVE, unlimited transfers,
+  £4.8 ITB): Trafford; De Cuyper, Hume, Gabriel, Muharemović, Mukiele;
+  LP→Ødegaard, Groß(V), GW, Hughes, Dowell; Haaland(C), Delap, Havertz;
+  Dubravka £3.8 bench GK has RED flag — told to swap for any unflagged
+  cheap GK + move MUKIELE TO 1ST SUB (was last, behind fodder).
+  FINAL FH XI: Trafford; Gabriel, De Cuyper, Muharemović, Hume; Groß(V),
+  Ødegaard, Gibbs-White; Haaland(C), Delap, Havertz. Awaiting submit.
 - FH DIALOG BUG (1 Jan screenshot): chip modal claims deadline "Tue 30
   Dec 18:30" while same screen's header says GW19 deadline Fri 1 Jan
   22:30 and Play button is active — stale pre-amendment template text.
