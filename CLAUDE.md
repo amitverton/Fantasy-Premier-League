@@ -381,6 +381,15 @@ red card, and Konsa's rotation in one morning):
   build 15 (XI + Mukiele + 3 fodder), Haaland(C) H TOT, Havertz(VC),
   submit before Fri 22:30. Awaiting confirmation screenshot.
 
+- FH DIALOG BUG (1 Jan screenshot): chip modal claims deadline "Tue 30
+  Dec 18:30" while same screen's header says GW19 deadline Fri 1 Jan
+  22:30 and Play button is active — stale pre-amendment template text.
+  Advice: play chip IMMEDIATELY to make the ambiguity moot.
+  CONFIRMED from dialog: SECOND FREE HIT exists for the second half;
+  FH cannot be played in consecutive GWs → with FH1 in GW19, FH2 is
+  usable from GW21 onward. Add to second-half chip planning (with new
+  BB/TC/WC set — verify what the app shows after GW19).
+
 ## Watchlist (user-flagged + data-confirmed)
 
 - Konsa: BOUGHT 19 Oct (user-flagged, verified 4 straight starts).
