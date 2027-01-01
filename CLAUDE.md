@@ -381,6 +381,13 @@ red card, and Konsa's rotation in one morning):
   build 15 (XI + Mukiele + 3 fodder), Haaland(C) H TOT, Havertz(VC),
   submit before Fri 22:30. Awaiting confirmation screenshot.
 
+- FH FINAL v2 (user veto, endorsed): ANDERSON OUT of FH — user didn't
+  buy City-mid-v-Spurs; GIBBS-WHITE KEPT instead (90s all season, 9 pts
+  GW18, H FUL soft fixture vs Anderson's H TOT + Maresca risk — wins on
+  every axis; Forest double with Delap). Now 9 swaps not 10.
+  FINAL FH XI 4-3-3: Trafford; Gabriel, De Cuyper, Muharemović, Hume;
+  Groß, Lewis-Potter, GIBBS-WHITE; Haaland(C, H TOT), Delap, Havertz(VC).
+  Bench Mukiele + 3 fodder.
 - FH DIALOG BUG (1 Jan screenshot): chip modal claims deadline "Tue 30
   Dec 18:30" while same screen's header says GW19 deadline Fri 1 Jan
   22:30 and Play button is active — stale pre-amendment template text.
