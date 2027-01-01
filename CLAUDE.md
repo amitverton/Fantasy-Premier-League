@@ -401,6 +401,15 @@ red card, and Konsa's rotation in one morning):
   cheap GK + move MUKIELE TO 1ST SUB (was last, behind fodder).
   FINAL FH XI: Trafford; Gabriel, De Cuyper, Muharemović, Hume; Groß(V),
   Ødegaard, Gibbs-White; Haaland(C), Delap, Havertz. Awaiting submit.
+- FH v4 FINAL-FINAL (1 Jan morning): user's Ødegaard buy initially
+  displaced MUHAREMOVIĆ not LP — corrected (Muharemović back, LP to
+  bench as 1st sub). Gut checks settled by data: (a) "Everton due a
+  goal / missed hatful v City" — team xG v MCI only 0.87 (trend
+  0.80/1.41/0.87) = thin chances, not bad luck; Leeds pair stays.
+  (b) "Swap LP + start another mid" — no affordable mid beats Delap/
+  Havertz/defenders on this slate (Palmer cold+unaffordable, Tzolis =
+  illegal 4th ARS, rest away at LIV/CHE/BRE); LP = ideal 1st sub
+  (real starter, home fixture). NO MORE CHANGES — submit.
 - FH DIALOG BUG (1 Jan screenshot): chip modal claims deadline "Tue 30
   Dec 18:30" while same screen's header says GW19 deadline Fri 1 Jan
   22:30 and Play button is active — stale pre-amendment template text.
