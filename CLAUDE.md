@@ -368,6 +368,12 @@ red card, and Konsa's rotation in one morning):
   SUBMIT Fri 1 Jan evening, deadline 22:30 — last chip, no second chance.
   GW20 AGENDA: Hill flag, Alysson fitness, 2 FTs, ~£0.1 ITB, January
   market (Saka, Rudoni, Everton/Pickford watch), new chip set arrives.
+- FORM AUDIT UPDATE 1 Jan (user: "United and Palace playing better" —
+  Rule-2 rebuild GW14-18): MAN UTD 9pts WLLWW, 2-0 + 2-0 last two — the
+  1-Dec AVOID tag is STALE, remove it. Palace 6pts 1W3D1L = draw machine,
+  not hot. BRIGHTON 11pts unbeaten with two 4-0s — FH pair reframed as
+  in-form home attackers, not CS-vs-bad-team; picks stand. Brentford
+  ~8pts. FH unchanged.
 - 1 JAN deadline-day sweep: ALL 12 FH names CLEAN. GW18 avg finalized 56
   (48 vs 56). App confirms MCI-TOT (Haaland TOT (H)) + all FH fixtures;
   FH still unplayed at 2:23am, 2 FTs + £0.1 on real squad, Hill still
